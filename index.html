@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier Ivanova | Alta Costura</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Ivanova <span>Atelier</span></div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#about">Trayectoria</a></li>
+                <li><a href="#gallery">Portafolio</a></li>
+                <li><a href="#courses">Cursos</a></li>
+                <li><a href="#contact" class="btn-nav">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-wrapper">
+            <div class="hero-content">
+                <h1>Diseños Exclusivos y Confección a Medida</h1>
+                <p>Más de 25 años de experiencia transformando telas en arte.</p>
+                <a href="https://wa.me/584127694407" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Solicitar Presupuesto
+                </a>
+            </div>
+        
+            <div class="hero-carousel">
+                <div class="carousel-container">
+                    <img src="img/img_carrusel1.jpg" alt="Diseño 1" class="active">
+                    <img src="img/img_carrusel2.jpg" alt="Diseño 2">
+                    <img src="img/img_carrusel3.jpg" alt="Diseño 3">
+                    <img src="img/img_carrusel4.jpg" alt="Diseño 4">
+                    <img src="img/img_carrusel5.jpg" alt="Diseño 5">
+                    <img src="img/img_carrusel6.jpg" alt="Diseño 6">
+                </div>
+                <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Experiencia y Pasión</h2>
+                <p>Con una vasta trayectoria en el mundo de la moda, Ivanova Atelier ha destacado por su precisión y creatividad en eventos de alta costura, incluyendo la participación en certámenes de belleza regionales y desfiles de moda local.</p>
+                <p>Cada prenda es tratada con el mayor cuidado, asesorando a cada cliente para encontrar el diseño ideal que resalte su figura, asegurando un ajuste perfecto y materiales de calidad.</p>
+            </div>
+            <div class="about-image">
+                <img src="img/img_mama-trabajando.jpg" alt="Trabajando en el atelier">
+                <img src="img/img_mama_trabajando2.jpg" alt="Detalle de costura" style="margin-top: 20px;">
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>Nuestras <span>Creaciones</span></h2>
+        <div class="grid-galeria">
+            <div class="card"><img src="img/img_vestido1.jpg"><div class="info"><h3>Traje Formal de Dama</h3></div></div>
+            <div class="card"><img src="img/img_vestido2.jpg"><div class="info"><h3>Vestido de Gala</h3></div></div>
+            <div class="card"><img src="img/img_vestido3.jpg"><div class="info"><h3>Vestido de Noche</h3></div></div>
+            <div class="card"><img src="img/img_vestido4.jpg"><div class="info"><h3>Traje de Baño</h3></div></div>
+            <div class="card"><img src="img/img_vestido5.jpg"><div class="info"><h3>Vestido para 15 Años</h3></div></div>
+            <div class="card"><img src="img/img_vestido6.jpg"><div class="info"><h3>Personal Outfit</h3></div></div>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <h2>Aprende el Arte de la Costura</h2>
+        <p class="subtitle">Cursos presenciales dictados por Jairy Gonzalez</p>
+        <div class="grid-cursos">
+            <div class="course-card">
+                <img src="img/img_curso_inicio.jpg" class="course-img" alt="Curso Inicio">
+                <i class="fas fa-pencil-ruler"></i>
+                <h3>Curso de Iniciación</h3>
+                <p>Aprende desde cero a tomar medidas y usar la máquina.</p>
+                <a href="https://wa.me/584127694407" class="btn-whatsapp-small">Más Información</a>
+            </div>
+            <div class="course-card">
+                <img src="img/img_curso_avanzado.jpg" class="course-img" alt="Curso Avanzado">
+                <i class="fas fa-cut"></i>
+                <h3>Alta Costura Avanzada</h3>
+                <p>Especialízate en moldería compleja y vestidos de novia.</p>
+                <a href="https://wa.me/584127694407" class="btn-whatsapp-small">Más Información</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>Testimonios</h2>
+        <div class="grid-testimonios">
+            <div class="testimonio-card">
+                <p>"Un trabajo impecable, mi vestido quedó justo como lo soñé. 100% recomdendada"</p>
+                <h3>- María Rodríguez</h3>
+            </div>
+            <div class="testimonio-card">
+                <p>"Excelente profesora, aprendí muchísimo en el curso."</p>
+                <h3>- Ana Pérez</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="follow-us">
+        <h2>Síguenos</h2>
+        <p>Visita nuestro perfil de Instagram para ver más contenido.</p>
+        <a href="https://www.instagram.com/ivanova_venezuela/" class="btn-whatsapp">Ver Instagram</a>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contacto</h2>
+        <p>¿Tienes alguna duda o quieres un presupuesto?</p>
+        <div class="contact-methods">
+            <a href="mailto:ejemplo@correo.com" class="btn-email"><i class="fas fa-envelope"></i> Enviar Correo</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Atelier Ivanova. Creado por Andreina Gonzalez.</p>
+    </footer>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-container img');
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (n + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        function changeSlide(n) { showSlide(currentSlide + n); }
+        setInterval(() => changeSlide(1), 4000);
+    </script>
+</body>
+</html>
